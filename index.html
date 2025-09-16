@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Collectible Bidding App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Collectible Bidding App</h1>
+  <p>Two users can bid on a rare vintage watch</p>
+
+  <div class="container">
+    <!-- User 1 -->
+    <div class="card">
+      <div class="user-title"><span class="dot blue"></span>User 1</div>
+      <input type="number" id="user1Bid" placeholder="Enter your bid">
+      <button onclick="placeBid(1)">Place Bid</button>
+    </div>
+
+    <!-- Highest Bidder -->
+    <div class="card">
+      <h3>🏆 Current Highest Bidder</h3>
+      <p id="highestBidder">No bids placed yet</p>
+    </div>
+
+    <!-- User 2 -->
+    <div class="card">
+      <div class="user-title"><span class="dot green"></span>User 2</div>
+      <input type="number" id="user2Bid" placeholder="Enter your bid">
+      <button onclick="placeBid(2)">Place Bid</button>
+    </div>
+
+    <!-- Bid History -->
+    <div class="card">
+      <h3>Bid History</h3>
+      <div class="history" id="bidHistory">No bids to display</div>
+    </div>
+  </div>
+
+  <button class="reset-btn" onclick="resetBidding()">⟳ Reset Bidding</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
