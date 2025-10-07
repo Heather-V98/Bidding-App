@@ -47,7 +47,7 @@ body {
   .green { background: green; }
   
   input {
-    width: 100%;
+    width: 90%;
     padding: 10px;
     border-radius: 6px;
     border: 1px solid #ccc;
@@ -55,7 +55,7 @@ body {
   }
   
   button {
-    width: 100%;
+    width: 97%;
     padding: 10px;
     background: #666;
     color: white;
@@ -82,12 +82,12 @@ body {
     padding: 10px;
     width: 200px;
     border-radius: 6px;
-    background: #eee;
+    background: #666;
     border: 1px solid #ccc;
     cursor: pointer;
   }
   .reset-btn:hover {
-    background: #ddd;
+    background: #444;
   }
   
   /* ✅ Responsive Styles */
